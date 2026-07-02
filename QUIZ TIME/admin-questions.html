@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Questions</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container admin-page">
+    <h1>Manage Quiz Questions</h1>
+    <p class="admin-note">Edit the questions users see in the quiz and mark the correct answer for each option.</p>
+
+    <div class="admin-controls">
+      <a href="admin.html" class="back-link">Back to admin panel</a>
+      <button id="add-question-btn" type="button">Add Question</button>
+      <button id="reset-questions-btn" type="button">Reset to Defaults</button>
+    </div>
+
+    <div class="subject-builder">
+      <div class="subject-builder-row">
+        <label class="setting-field" for="new-subject-input">Add subject
+          <input id="new-subject-input" type="text" placeholder="e.g. Literature" />
+        </label>
+        <button id="add-subject-btn" type="button">Add Subject</button>
+      </div>
+      <div class="subject-builder-row">
+        <label class="setting-field" for="subject-delete-select">Delete subject
+          <select id="subject-delete-select"></select>
+        </label>
+        <button id="delete-subject-btn" type="button">Delete Subject</button>
+      </div>
+    </div>
+    <div id="subject-builder-status" class="status-message"></div>
+
+    <div id="admin-status" class="status-message"></div>
+
+    <div class="question-editor-layout">
+      <section class="question-list-panel">
+        <h2>Current Questions</h2>
+        <div id="question-list" class="question-list"></div>
+      </section>
+
+      <section class="question-form-panel">
+        <h2>Edit Question</h2>
+        <form id="question-form" class="question-form">
+          <label for="question-subject-select">Subject</label>
+          <select id="question-subject-select"></select>
+
+          <label for="question-text">Question</label>
+          <textarea id="question-text" rows="3" required></textarea>
+
+          <div class="answer-grid">
+            <label class="answer-edit-row">
+              <span>Option 1</span>
+              <input type="text" id="answer-0" required />
+              <input type="radio" name="correct-answer" value="0" />
+            </label>
+            <label class="answer-edit-row">
+              <span>Option 2</span>
+              <input type="text" id="answer-1" required />
+              <input type="radio" name="correct-answer" value="1" />
+            </label>
+            <label class="answer-edit-row">
+              <span>Option 3</span>
+              <input type="text" id="answer-2" required />
+              <input type="radio" name="correct-answer" value="2" />
+            </label>
+            <label class="answer-edit-row">
+              <span>Option 4</span>
+              <input type="text" id="answer-3" required />
+              <input type="radio" name="correct-answer" value="3" />
+            </label>
+          </div>
+
+          <div class="question-form-actions">
+            <button type="submit">Save Question</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script src="admin-protect.js"></script>
+  <script src="admin-questions.js"></script>
+</body>
+</html>

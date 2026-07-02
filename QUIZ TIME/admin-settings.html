@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Settings</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container admin-page">
+    <h1>Admin Settings</h1>
+    <p class="admin-note">Manage quiz timer, subjects, and quiz enable state.</p>
+
+    <div class="admin-controls">
+      <a href="admin.html" class="back-link">Dashboard</a>
+      <a href="admin-students.html" class="back-link">Students</a>
+      <a href="admin-questions.html" class="back-link">Subjects & Questions</a>
+      <a href="index.html" class="back-link">Back to quiz</a>
+    </div>
+
+    <div id="admin-id-box" class="admin-id-box"></div>
+    <div id="admin-status" class="status-message"></div>
+
+    <section class="quiz-settings-card admin-screen active" id="screen-settings">
+      <h2>Quiz Settings</h2>
+      <label class="setting-field" for="toggle-quiz-btn">Quiz Available
+        <button id="toggle-quiz-btn" type="button">Disable Quiz</button>
+      </label>
+      <label class="setting-field" for="timer-seconds">Timer duration (seconds)
+        <input id="timer-seconds" type="number" min="30" step="30" value="600" />
+      </label>
+      <label class="setting-field" for="subject-input">Subjects (one per line)
+        <textarea id="subject-input" rows="4" placeholder="General\nGrammar\nLanguage"></textarea>
+      </label>
+      <div class="subject-builder">
+        <label class="setting-field" for="new-subject-input">Add subject
+          <input id="new-subject-input" type="text" placeholder="e.g. Literature" />
+        </label>
+        <button id="add-subject-btn" type="button">Add Subject</button>
+      </div>
+      <div id="subject-builder-status" class="status-message"></div>
+      <div class="admin-user-actions">
+        <button id="save-settings-btn" type="button">Save Settings</button>
+        <button id="reset-settings-btn" type="button">Reset Defaults</button>
+      </div>
+      <div class="admin-user-actions">
+        <button id="export-settings-btn" type="button">Export Settings</button>
+        <button id="import-settings-btn" type="button">Import Settings</button>
+        <input id="import-file-input" type="file" accept="application/json" style="display:none;" />
+      </div>
+      <p class="admin-note">Use export/import to copy settings between browsers on the same PC.</p>
+    </section>
+  </div>
+
+  <script src="admin-protect.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

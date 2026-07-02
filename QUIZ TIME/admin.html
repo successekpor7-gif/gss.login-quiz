@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container admin-page">
+    <h1>Admin Panel</h1>
+    <p class="admin-note">Manage quiz availability and user entries.</p>
+
+    <div class="admin-controls">
+      <a href="admin-settings.html" class="back-link">Quiz Settings</a>
+      <a href="admin-students.html" class="back-link">Students</a>
+      <a href="admin-questions.html" class="back-link">Subjects & Questions</a>
+      <a href="index.html" class="back-link">Back to quiz</a>
+    </div>
+
+    <div id="admin-id-box" class="admin-id-box"></div>
+    <div id="admin-status" class="status-message"></div>
+
+    <section class="quiz-settings-card">
+      <h2>Admin Dashboard</h2>
+      <p>Use the links above to manage quiz settings, student registration, and question banks.</p>
+    </section>
+  </div>
+
+  <script src="admin-protect.js"></script>
+</body>
+</html>

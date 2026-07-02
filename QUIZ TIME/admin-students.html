@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Students</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container admin-page">
+    <h1>Student Management</h1>
+    <p class="admin-note">Register students and manage their registration codes.</p>
+
+    <div class="admin-controls">
+      <a href="admin.html" class="back-link">Dashboard</a>
+      <a href="admin-settings.html" class="back-link">Settings</a>
+      <a href="admin-questions.html" class="back-link">Subjects & Questions</a>
+      <a href="index.html" class="back-link">Back to quiz</a>
+    </div>
+
+    <div id="admin-id-box" class="admin-id-box"></div>
+    <div id="student-status" class="status-message"></div>
+
+    <section class="quiz-settings-card admin-screen active" id="screen-students">
+      <h2>Register Students</h2>
+      <label class="setting-field" for="student-name">Student full name
+        <input id="student-name" type="text" placeholder="e.g. John Doe" />
+      </label>
+      <label class="setting-field" for="student-email">Student email (optional)
+        <input id="student-email" type="email" placeholder="student@example.com" />
+      </label>
+      <div class="admin-user-actions">
+        <button id="register-student-btn" type="button">Register Student & Generate Code</button>
+      </div>
+
+      <div id="student-list-section" class="question-list" style="display:none; margin-top: 16px;">
+        <h3>Registered Students</h3>
+        <div id="student-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="admin-protect.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

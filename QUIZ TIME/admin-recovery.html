@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Recovery</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container auth-page">
+    <h1>Admin Recovery</h1>
+    <p>Use your username to recover your private admin ID.</p>
+
+    <div class="auth-box">
+      <label for="recovery-user">Admin username</label>
+      <input id="recovery-user" type="text" placeholder="admin" />
+      <button id="recover-btn" type="button">Show My ID</button>
+      <p id="recovery-status" class="status-message"></p>
+      <p class="small-note"><a href="admin-auth.html">Back to admin login</a></p>
+    </div>
+  </div>
+
+  <script src="admin-recovery.js"></script>
+</body>
+</html>

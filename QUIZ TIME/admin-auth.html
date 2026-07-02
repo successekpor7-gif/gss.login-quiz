@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Access</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container auth-page">
+    <h1>Admin Control Panel</h1>
+    <p>Admin registration, login, and student management.</p>
+
+    <div class="auth-box">
+      <h2>Admin Login</h2>
+      <label for="admin-user">Admin username</label>
+      <input id="admin-user" type="text" placeholder="admin" />
+
+      <label for="admin-id">Private admin ID</label>
+      <input id="admin-id" type="text" placeholder="Enter your private ID" />
+
+      <div class="auth-actions">
+        <button id="register-btn" type="button">Register Admin</button>
+        <button id="login-btn" type="button">Login to Admin Panel</button>
+      </div>
+      <p id="auth-status" class="status-message"></p>
+      <p class="small-note"><a href="admin-recovery.html">Forgot your admin ID?</a></p>
+    </div>
+
+    <p class="small-note"><a href="index.html">Back to quiz</a></p>
+  </div>
+
+  <script src="admin-auth.js"></script>
+</body>
+</html>

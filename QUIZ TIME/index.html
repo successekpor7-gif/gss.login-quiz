@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Time</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="screen active" id="start-screen">
+      <h1>Quiz Time!</h1>
+      <p>Student quiz sign-in</p>
+      <p>Enter your registration code to begin the quiz.</p>
+      <p id="status-message" class="status-message"></p>
+      <label class="name-label" for="player-name">Registration code</label>
+      <input id="player-name" type="text" placeholder="e.g. 20266XXXXXXXXXXXAB" />
+      <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <div class="screen" id="quiz-screen">
+      <div class="quiz-toolbar">
+        <label class="toolbar-field" for="subject-select">Subject
+          <select id="subject-select">
+            <option value="General">General</option>
+            <option value="Grammar">Grammar</option>
+            <option value="Language">Language</option>
+          </select>
+        </label>
+        <div class="timer-box">Time left: <strong id="timer-display">10:00</strong></div>
+      </div>
+
+      <section class="calculator-card compact" aria-label="Calculator">
+        <h3>Calculator</h3>
+        <input id="calc-display" class="calc-display" type="text" value="0" readonly />
+        <div class="calc-grid compact-grid">
+          <button type="button" class="calc-btn" data-calc="7">7</button>
+          <button type="button" class="calc-btn" data-calc="8">8</button>
+          <button type="button" class="calc-btn" data-calc="9">9</button>
+          <button type="button" class="calc-btn operator" data-calc="/">÷</button>
+          <button type="button" class="calc-btn" data-calc="4">4</button>
+          <button type="button" class="calc-btn" data-calc="5">5</button>
+          <button type="button" class="calc-btn" data-calc="6">6</button>
+          <button type="button" class="calc-btn operator" data-calc="*">×</button>
+          <button type="button" class="calc-btn" data-calc="1">1</button>
+          <button type="button" class="calc-btn" data-calc="2">2</button>
+          <button type="button" class="calc-btn" data-calc="3">3</button>
+          <button type="button" class="calc-btn operator" data-calc="-">−</button>
+          <button type="button" class="calc-btn" data-calc="0">0</button>
+          <button type="button" class="calc-btn" data-calc=".">.</button>
+          <button type="button" class="calc-btn clear" data-calc="C">C</button>
+          <button type="button" class="calc-btn operator" data-calc="+">+</button>
+          <button type="button" class="calc-btn equal" data-calc="=">=</button>
+        </div>
+      </section>
+
+      <div class="quiz-header">
+        <h2 id="question-text">Questions</h2>
+        <p id="player-name-display" class="player-name-display"></p>
+        <div class="info">
+          <p>question <span id="current-question">1</span> of <span id="total-questions">5</span></p>
+          <p>score: <span id="score">0</span></p>
+        </div>
+      </div>
+
+      <div id="answers-container" class="answers-container"></div>
+
+      <div class="quiz-controls">
+        <button id="prev-btn" type="button">Previous</button>
+        <button id="next-btn" type="button">Next</button>
+        <button id="submit-btn" type="button">Submit Quiz</button>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progress" class="progress"></div>
+      </div>
+
+      <div id="confirm-overlay" class="confirm-overlay hidden">
+        <div class="confirm-box">
+          <p>Are you sure you want to submit this quiz?</p>
+          <div class="confirm-actions">
+            <button id="confirm-yes" type="button">Yes</button>
+            <button id="confirm-no" type="button">No</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="result-screen" class="screen">
+      <h1>Quiz result</h1>
+      <div class="result-info">
+        <p>you scored: <span id="final-score">0</span> out of <span id="max-score">5</span></p>
+      </div>
+      <div id="result-message">Good job — keep it up</div>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
